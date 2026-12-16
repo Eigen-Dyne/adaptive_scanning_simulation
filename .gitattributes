@@ -1,0 +1,11 @@
+# The stack runs on Linux (natively, or in WSL2 on Windows). Keep text files
+# LF in every checkout, including Windows ones, so scripts, Dockerfiles,
+# entrypoints and .env files are never converted to CRLF.
+* text=auto eol=lf
+
+# Binary assets: never convert.
+*.stl   -text
+*.png   binary
+*.jpg   binary
+*.pdf   binary
+*.xlsx  binary
